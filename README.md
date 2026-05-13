@@ -2,10 +2,17 @@
 
 This repository contains my Excel and Power BI dashboard projects focused on business reporting, operations analysis, and data visualization.
 
----
+## Dataset Overview
+
+The project uses the Superstore retail dataset containing approximately:
+
+- 9,994 rows
+- 21 columns
+- Sales, Profit, Quantity, Discount, Category, Region, Customer, and Order information
+
+The dataset represents retail business operations across different product categories and regions in the United States. It was used to analyze sales performance, profitability, operational trends, and KPI metrics.
 
 # Projects Included
-
 ## 1. Excel Sales & Operations Dashboard
 Tools Used:
 - Microsoft Excel
